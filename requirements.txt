@@ -1,0 +1,4 @@
+requests>=2.31,<3
+Pillow>=10,<14
+pyarrow>=15
+matplotlib>=3.7,<4

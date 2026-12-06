@@ -1,0 +1,184 @@
+{
+  "GSM8K": {
+    "n": 64,
+    "workstation": 60,
+    "spark": 62,
+    "both": 59,
+    "ws_only": 1,
+    "spark_only": 3,
+    "exact_unadjusted_p": 0.625
+  },
+  "BBH date_understanding": {
+    "n": 12,
+    "workstation": 12,
+    "spark": 12,
+    "both": 12,
+    "ws_only": 0,
+    "spark_only": 0,
+    "exact_unadjusted_p": 1
+  },
+  "BBH logical_deduction_five_objects": {
+    "n": 12,
+    "workstation": 10,
+    "spark": 12,
+    "both": 10,
+    "ws_only": 0,
+    "spark_only": 2,
+    "exact_unadjusted_p": 0.5
+  },
+  "BBH tracking_shuffled_objects_five_objects": {
+    "n": 12,
+    "workstation": 12,
+    "spark": 12,
+    "both": 12,
+    "ws_only": 0,
+    "spark_only": 0,
+    "exact_unadjusted_p": 1
+  },
+  "BBH multistep_arithmetic_two": {
+    "n": 12,
+    "workstation": 12,
+    "spark": 12,
+    "both": 12,
+    "ws_only": 0,
+    "spark_only": 0,
+    "exact_unadjusted_p": 1
+  },
+  "MATH L4-5 direct": {
+    "n": 16,
+    "workstation": 12,
+    "spark": 14,
+    "both": 12,
+    "ws_only": 0,
+    "spark_only": 2,
+    "exact_unadjusted_p": 0.5
+  },
+  "MATH L4-5 thinking": {
+    "n": 16,
+    "workstation": 16,
+    "spark": 16,
+    "both": 16,
+    "ws_only": 0,
+    "spark_only": 0,
+    "exact_unadjusted_p": 1
+  },
+  "HumanEval": {
+    "n": 32,
+    "workstation": 31,
+    "spark": 30,
+    "both": 29,
+    "ws_only": 2,
+    "spark_only": 1,
+    "exact_unadjusted_p": 1
+  },
+  "Chinese structured instructions": {
+    "n": 16,
+    "workstation": 6,
+    "spark": 2,
+    "both": 2,
+    "ws_only": 4,
+    "spark_only": 0
+  },
+  "Native tool calls": {
+    "n": 12,
+    "workstation": 12,
+    "spark": 12,
+    "both": 12,
+    "ws_only": 0,
+    "spark_only": 0
+  },
+  "Multi-turn correction": {
+    "n": 12,
+    "workstation": 12,
+    "spark": 4,
+    "both": 4,
+    "ws_only": 8,
+    "spark_only": 0
+  },
+  "Long-context two-key retrieval": {
+    "n": 9,
+    "workstation": 1,
+    "spark": 0,
+    "both": 0,
+    "ws_only": 1,
+    "spark_only": 0
+  },
+  "Chart vision": {
+    "n": 12,
+    "workstation": 12,
+    "spark": 6,
+    "both": 6,
+    "ws_only": 6,
+    "spark_only": 0
+  },
+  "MMLU-Pro math": {
+    "n": 10,
+    "workstation": 5,
+    "spark": 9,
+    "both": 5,
+    "ws_only": 0,
+    "spark_only": 4,
+    "exact_unadjusted_p": 0.125
+  },
+  "MMLU-Pro economics": {
+    "n": 10,
+    "workstation": 7,
+    "spark": 10,
+    "both": 7,
+    "ws_only": 0,
+    "spark_only": 3,
+    "exact_unadjusted_p": 0.25
+  },
+  "MMLU-Pro psychology": {
+    "n": 10,
+    "workstation": 6,
+    "spark": 6,
+    "both": 5,
+    "ws_only": 1,
+    "spark_only": 1,
+    "exact_unadjusted_p": 1
+  },
+  "MMLU-Pro business": {
+    "n": 10,
+    "workstation": 8,
+    "spark": 10,
+    "both": 8,
+    "ws_only": 0,
+    "spark_only": 2,
+    "exact_unadjusted_p": 0.5
+  },
+  "MMLU-Pro philosophy": {
+    "n": 10,
+    "workstation": 8,
+    "spark": 8,
+    "both": 7,
+    "ws_only": 1,
+    "spark_only": 1,
+    "exact_unadjusted_p": 1
+  },
+  "MMLU-Pro history": {
+    "n": 10,
+    "workstation": 4,
+    "spark": 6,
+    "both": 4,
+    "ws_only": 0,
+    "spark_only": 2,
+    "exact_unadjusted_p": 0.5
+  },
+  "Bilingual grounded QA": {
+    "n": 12,
+    "workstation": 1,
+    "spark": 0,
+    "both": 0,
+    "ws_only": 1,
+    "spark_only": 0
+  },
+  "All": {
+    "n": 309,
+    "workstation": 247,
+    "spark": 243,
+    "both": 222,
+    "ws_only": 25,
+    "spark_only": 21
+  }
+}

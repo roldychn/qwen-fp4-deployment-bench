@@ -1,0 +1,58 @@
+{
+  "Chinese analysis": {
+    "workstation": {
+      "ttft_s": 0.027,
+      "wall_s": 1.125,
+      "decode_tok_s": 152.246,
+      "output_tokens": 168.0
+    },
+    "spark": {
+      "ttft_s": 0.109,
+      "wall_s": 5.343,
+      "decode_tok_s": 55.067,
+      "output_tokens": 269.5
+    }
+  },
+  "code": {
+    "workstation": {
+      "ttft_s": 0.028,
+      "wall_s": 2.067,
+      "decode_tok_s": 250.684,
+      "output_tokens": 512.0
+    },
+    "spark": {
+      "ttft_s": 0.139,
+      "wall_s": 6.93,
+      "decode_tok_s": 75.884,
+      "output_tokens": 512.0
+    }
+  },
+  "math": {
+    "workstation": {
+      "ttft_s": 0.028,
+      "wall_s": 1.772,
+      "decode_tok_s": 241.955,
+      "output_tokens": 423.0
+    },
+    "spark": {
+      "ttft_s": 0.174,
+      "wall_s": 7.235,
+      "decode_tok_s": 65.401,
+      "output_tokens": 501.5
+    }
+  },
+  "prose": {
+    "workstation": {
+      "ttft_s": 0.028,
+      "wall_s": 2.299,
+      "decode_tok_s": 196.846,
+      "output_tokens": 448.0
+    },
+    "spark": {
+      "ttft_s": 0.173,
+      "wall_s": 10.207,
+      "decode_tok_s": 38.203,
+      "output_tokens": 381.0
+    }
+  }
+}
