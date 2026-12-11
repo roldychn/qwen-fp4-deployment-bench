@@ -44,3 +44,13 @@
 两套部署的 API 分别报告 262,144 和 1,048,576 tokens 上下文上限，共同实测到约 10.5 万输入 tokens。数学、代码和知识题使用固定种子的公开题子集，自建任务覆盖特定输入格式。工具测试匹配实际返回的函数名和参数。图表测试只检查柱状图读数。长文题同时检查找回内容与 JSON 可解析性。较小的分项和多轮模板不宜外推到所有任务。
 
 [英文分析、长文分档和预算复测](README.md) · [逐题结果](results/items.jsonl) · [复现方法](METHODOLOGY.md)
+---
+
+## Blackwell 本地 Agent 技术栈
+
+本仓库是面向本地与前沿 Agent 的模块化技术栈组成部分（[主页总览](https://github.com/roldychn)）：
+
+- **记忆与抗压缩增强（CPU / DGX Spark）**：[elephas](https://github.com/roldychn/elephas) — 基于 MCP 的可校准 NVFP4 多模态 RAG、修订链、`context_pack` 与压缩漂移修复
+- **本地模型推理与能力评测**：[qwen-fp4-deployment-bench](https://github.com/roldychn/qwen-fp4-deployment-bench) — DGX Spark 与 RTX PRO 6000 上的 FP4 能力、长上下文、视觉与吞吐配对实测
+- **多节点可观测性**：[terminal-monitor](https://github.com/roldychn/terminal-monitor) — 本机/远端 GPU、vLLM 与 Agent 用量终端监控
+- **本地 Agent 实战**：[nightjar](https://github.com/roldychn/nightjar)（受限本地模型家庭网络看护） · [sparky-artificial-life](https://github.com/roldychn/sparky-artificial-life)（DGX Spark 持续运行具身实验）

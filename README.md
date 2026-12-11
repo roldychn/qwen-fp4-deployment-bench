@@ -71,3 +71,13 @@ The performance prompts measure timing only. We did not grade their writing styl
 ## Reproduction
 
 [Methods, exact task definitions and run commands](METHODOLOGY.md) · [Item-level data](results/items.jsonl) · [Source checksums](data-hashes.json) · [Published community comparison that motivated the workload split](https://forums.developer.nvidia.com/t/391154)
+---
+
+## Part of the Blackwell Local Agent Stack
+
+This repository is part of a modular stack exploring how to amplify local and frontier agents on NVIDIA Blackwell ([overview](https://github.com/roldychn)):
+
+- **Memory & Anti-Compaction (CPU / DGX Spark)**: [elephas](https://github.com/roldychn/elephas) — calibrated NVFP4 multimodal RAG, revision chains, `context_pack`, and compaction-drift repair over MCP
+- **Local Model Serving & Eval**: [qwen-fp4-deployment-bench](https://github.com/roldychn/qwen-fp4-deployment-bench) — paired capability, long-context, vision & throughput measurements on DGX Spark and RTX PRO 6000
+- **Observability**: [terminal-monitor](https://github.com/roldychn/terminal-monitor) — read-only terminal telemetry for local/remote GPUs, vLLM, and agent usage
+- **Local Agents in Action**: [nightjar](https://github.com/roldychn/nightjar) (bounded local-model home-network watchman) · [sparky-artificial-life](https://github.com/roldychn/sparky-artificial-life) (continuous embodied experiment on DGX Spark)
